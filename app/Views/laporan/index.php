@@ -72,9 +72,6 @@
                                 <button type="button" onclick="window.print()" class="btn btn-outline-secondary">
                                     <i class="bx bx-printer me-1"></i> Cetak / PDF
                                 </button>
-                                <button type="button" class="btn btn-success" onclick="alert('Export Excel dapat dihubungkan ke library PhpSpreadsheet')">
-                                    <i class="bx bx-file me-1"></i> Export Excel
-                                </button>
                             </div>
                         </div>
 
